@@ -1,0 +1,13 @@
+int numIdenticalPairs(int* nums, int numsSize) {
+    int count = 0;
+
+    for (int a = 0; a < numsSize; a++) {
+        for (int b = a + 1; b < numsSize; b++) {
+            if (nums[a] == nums[b]) {
+                count++;
+            }
+        }
+    }
+
+    return count;
+}
