@@ -1,0 +1,11 @@
+int* getConcatenation(int* a, int n, int* returnSize) {
+    int* b = malloc(2 * n * sizeof(int));
+
+    for (int k = 0; k < n; k++) {
+        b[k] = a[k];
+        b[k + n] = a[k];
+    }
+
+    *returnSize = 2 * n;
+    return b;
+}
